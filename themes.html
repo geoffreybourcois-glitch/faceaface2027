@@ -94,12 +94,12 @@
 
 <header>
   <div class="conteneur entete">
-    <a class="logo" href="index.html">
+    <a class="logo" href="/">
       <svg aria-hidden="true" width="40" height="28" viewBox="0 0 40 28"><circle cx="14" cy="14" r="12" fill="none" stroke="#818cf8" stroke-width="3"/><circle cx="26" cy="14" r="12" fill="none" stroke="#c4b5fd" stroke-width="3"/></svg>
       <span class="nom titre">FaceàFace<span>2027</span></span>
     </a>
     <nav aria-label="Navigation principale">
-      <a href="index.html">Candidats</a>
+      <a href="/">Candidats</a>
       <a href="mentions-legales.html#methode">Méthode</a>
     </nav>
   </div>
@@ -150,7 +150,7 @@ if (!a || !b || a === b) {
     <div class="erreur">
       <h2 class="titre">Choisissez d’abord deux candidats</h2>
       <p>Pour comparer des programmes, cochez deux candidats sur la page d’accueil.</p>
-      <a class="bouton" href="index.html">Choisir les candidats</a>
+      <a class="bouton" href="/">Choisir les candidats</a>
     </div>`;
   document.getElementById('barre').remove();
 } else {
@@ -165,7 +165,7 @@ if (!a || !b || a === b) {
             <span class="vs titre">VS</span>
             ${pastille(b)}
           </div>
-          <a class="changer" href="index.html?a=${a.id}&b=${b.id}">Changer de candidats</a>
+          <a class="changer" href="/?a=${a.id}&b=${b.id}">Changer de candidats</a>
         </div>
         <div>
           <h1 class="titre">Choisissez un thème</h1>

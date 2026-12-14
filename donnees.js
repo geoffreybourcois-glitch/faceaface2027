@@ -52,7 +52,11 @@ const THEMES = [
   { id: 'immigration', titre: 'Immigration', desc: 'Entrées, asile, intégration',
     icone: 'M3 12h13M12 7l5 5-5 5M20 4v16' },
   { id: 'institutions', titre: 'Institutions', desc: 'Constitution, référendum, mode de scrutin',
-    icone: 'M3 20h18M4 10h16M12 4l8 6H4zM7 10v10M12 10v10M17 10v10' }
+    icone: 'M3 20h18M4 10h16M12 4l8 6H4zM7 10v10M12 10v10M17 10v10' },
+  { id: 'numerique', titre: 'Numérique et IA', desc: 'Internet, données personnelles, intelligence artificielle',
+    icone: 'M7 7h10v10H7zM10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4' },
+  { id: 'autres', titre: 'Autres propositions', desc: 'Culture, sport et mesures hors des thèmes ci-dessus',
+    icone: 'M5 12h.01M12 12h.01M19 12h.01M3 5h18v14H3z' }
 ];
 
 function echapper(t) {
